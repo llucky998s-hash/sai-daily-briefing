@@ -1,125 +1,784 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sai's Daily Briefing — 18 December 2026</title><style>
-:root{--bg:#08090b;--card:#11151a;--line:#26303a;--text:#f4f7fb;--muted:#a9b3bf;--accent:#a6b0ff;--green:#9fe2b2;--warn:#ffd08a;--red:#ff8a8a}
-*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(900px 500px at 90% 0,#202657 0,transparent 55%),var(--bg);color:var(--text);font:15px/1.6 Inter,system-ui,sans-serif}
-.wrap{max-width:1080px;margin:auto;padding:22px 16px 60px}
-.top{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:18px}
-.brand{font-weight:800}
-.brand i{font-style:normal;display:inline-grid;place-items:center;background:linear-gradient(135deg,#d8ddff,#7885ff);color:#08090d;width:30px;height:30px;border-radius:9px;margin-right:8px}
-.date,.muted{color:var(--muted);font-size:13px}
-.hero{padding:45px 0 24px}
-.kicker,.tag{color:var(--accent);text-transform:uppercase;letter-spacing:.12em;font-weight:800;font-size:11px}
-.hero h1{font-size:clamp(38px,7vw,70px);line-height:1;letter-spacing:-.07em;max-width:850px;margin:10px 0 14px}
-.hero p{max-width:760px;color:var(--muted);font-size:16px}
-.notice{border:1px solid #5a4b2c;background:#2b2415;color:#ffe1aa;border-radius:12px;padding:12px 14px;margin:20px 0;font-size:13px}
-.bar{display:flex;justify-content:space-between;align-items:center;margin:24px 0 12px}
-.bar h2{font-size:23px;margin:0}
-.story{display:grid;grid-template-columns:.7fr 1.3fr;background:var(--card);border:1px solid var(--line);border-radius:17px;overflow:hidden;margin:14px 0}
-.story:nth-of-type(even){grid-template-columns:1.3fr .7fr}
-.story:nth-of-type(even) .pic{order:2}
-.pic{min-height:190px;background:#0d1116;position:relative;display:flex}
-.pic img{width:100%;height:100%;object-fit:cover}
-.none{margin:auto;text-align:center;color:var(--muted);padding:25px;font-size:13px}
-.source{position:absolute;top:12px;left:12px;background:#090b0dcc;border:1px solid #ffffff29;border-radius:99px;padding:4px 8px;font-size:11px;z-index:2}
-.copy{padding:22px 25px}
-.copy h3{font-size:clamp(21px,3vw,30px);line-height:1.08;letter-spacing:-.05em;margin:8px 0 10px}
-.copy p{color:#c5ccd5;margin:0 0 10px}
-.why{border-left:2px solid var(--green);padding-left:11px;color:#daf3df;font-size:13px;margin:13px 0}
-.why b{color:var(--green)}
-.links{display:flex;flex-wrap:wrap;gap:8px}
-.btn{border:1px solid var(--line);color:var(--text);text-decoration:none;border-radius:8px;padding:6px 9px;font-size:12px;font-weight:700}
-.bottom{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:25px}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:19px}
-.panel h2{margin:0 0 9px;font-size:20px}
-.panel li{margin:7px 0;color:#cbd2da}
-.foot{border-top:1px solid var(--line);margin-top:28px;padding-top:17px;color:var(--muted);font-size:12px}
-@media(max-width:720px){
-  .top{align-items:flex-start;flex-direction:column}
-  .story,.story:nth-of-type(even){display:block}
-  .story:nth-of-type(even) .pic{order:0}
-  .pic{min-height:165px}
-  .copy{padding:20px 17px}
-  .bottom{display:block}
-  .panel{margin:14px 0}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sai's Daily Briefing - December 18, 2026: AI, technology, and space news curated for ML engineers and researchers">
+<title>Sai's Daily Briefing — December 18, 2026</title>
+<style>
+:root {
+  --bg: #0b0d12;
+  --bg-elev: #12161f;
+  --bg-card: #161b26;
+  --border: #2a3042;
+  --text: #e8ecf4;
+  --text-muted: #8b95a8;
+  --accent: #00d4aa;
+  --accent-dim: #00d4aa33;
+  --accent-strong: #00ffcc;
+  --warn: #ffb800;
+  --danger: #ff4757;
+  --info: #4d9fff;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 4px 24px rgba(0,0,0,0.4);
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
 }
-</style></head><body><main class="wrap"><header class="top"><div class="brand"><i>S</i>Sai's Daily Briefing</div><div class="date">Friday · 18 December 2026</div></header><section class="hero"><div class="kicker">Coverage · 18 Dec first, then 12–17 Dec 2026</div><h1>Twenty things worth tracking in AI and tech.</h1><p>A complete, phone-friendly briefing for Lucky: current developments, model releases, and a live GitHub snapshot. Availability, licenses and stars can change; verify before committing compute or data.</p></section><div class="notice"><b>Evidence note:</b> Today's web scan found credible dated primary or specialist sources. Some model names and future-dated pages are new. Treat benchmark and pricing claims as vendor or tracker reports until independently reproduced.</div><div class="bar"><h2>1–10 · News and developments</h2><span class="muted">today → this week</span></div>
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f8fafc;
+    --bg-elev: #ffffff;
+    --bg-card: #f1f5f9;
+    --border: #e2e8f0;
+    --text: #1e293b;
+    --text-muted: #64748b;
+    --accent: #00a884;
+    --accent-dim: #00a88422;
+    --accent-strong: #009675;
+    --warn: #b8860b;
+    --danger: #dc2626;
+    --info: #2563eb;
+    --shadow: 0 4px 24px rgba(0,0,0,0.08);
+    --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+  }
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; scroll-behavior: smooth; }
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+a { color: var(--accent); text-decoration: none; transition: color 0.15s ease; }
+a:hover { color: var(--accent-strong); text-decoration: underline; }
+img { max-width: 100%; height: auto; border-radius: var(--radius-sm); }
+.header {
+  background: linear-gradient(135deg, var(--bg-elev) 0%, var(--bg-card) 100%);
+  border-bottom: 1px solid var(--border);
+  padding: 24px 16px;
+  position: sticky; top: 0; z-index: 100;
+  backdrop-filter: blur(12px);
+}
+.header-inner { max-width: 720px; margin: 0 auto; }
+.brand { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.brand-icon { width: 40px; height: 40px; background: linear-gradient(135deg, var(--accent), #0099cc); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; color: #0b0d12; }
+.brand-text h1 { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.02em; }
+.brand-text .date { font-size: 0.85rem; color: var(--text-muted); font-weight: 500; }
+.meta { display: flex; gap: 16px; margin-top: 12px; flex-wrap: wrap; font-size: 0.8rem; color: var(--text-muted); }
+.meta span { display: flex; align-items: center; gap: 6px; }
+.main { max-width: 720px; margin: 0 auto; padding: 24px 16px 40px; }
+.section { margin-bottom: 32px; }
+.section-title { font-size: 1.1rem; font-weight: 700; display: flex; align-items: center; gap: 10px; margin-bottom: 16px; color: var(--text); }
+.section-title::before { content: ""; width: 4px; height: 20px; background: var(--accent); border-radius: 2px; }
+.item { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; margin-bottom: 16px; box-shadow: var(--shadow-sm); transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease; }
+.item:hover { transform: translateY(-2px); box-shadow: var(--shadow); border-color: var(--accent-dim); }
+.item-header { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+.item-rank { font-size: 1.5rem; font-weight: 800; color: var(--accent); line-height: 1; min-width: 36px; }
+.item-rank.small { font-size: 1.2rem; }
+.item-meta { flex: 1; min-width: 120px; }
+.item-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 4px; color: var(--text); }
+.item-badges { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.badge { font-size: 0.65rem; font-weight: 600; padding: 3px 8px; border-radius: 999px; background: var(--bg-elev); border: 1px solid var(--border); color: var(--text-muted); white-space: nowrap; }
+.badge.accent { background: var(--accent-dim); border-color: var(--accent); color: var(--accent); }
+.badge.warn { background: rgba(255,184,0,0.15); border-color: var(--warn); color: var(--warn); }
+.badge.info { background: rgba(77,159,255,0.15); border-color: var(--info); color: var(--info); }
+.badge.danger { background: rgba(255,71,87,0.15); border-color: var(--danger); color: var(--danger); }
+.item-image { width: 100%; border-radius: var(--radius-sm); margin: 12px 0; background: var(--bg-elev); border: 1px solid var(--border); }
+.item-image.unavailable { display: flex; align-items: center; justify-content: center; min-height: 120px; color: var(--text-muted); font-size: 0.85rem; text-align: center; padding: 20px; }
+.item-body { font-size: 0.95rem; color: var(--text); }
+.item-body p { margin-bottom: 10px; }
+.item-body strong { color: var(--text); }
+.item-links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--border); }
+.link-btn { font-size: 0.8rem; font-weight: 600; padding: 8px 14px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--bg-elev); color: var(--text); display: inline-flex; align-items: center; gap: 6px; transition: all 0.15s ease; }
+.link-btn:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; background: var(--accent-dim); }
+.link-btn.primary { background: var(--accent); border-color: var(--accent); color: #0b0d12; }
+.link-btn.primary:hover { background: var(--accent-strong); border-color: var(--accent-strong); color: #0b0d12; }
+.why-matters { background: var(--accent-dim); border-left: 3px solid var(--accent); padding: 12px 14px; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; margin: 12px 0; font-size: 0.9rem; }
+.why-matters strong { color: var(--accent-strong); }
+.use-case { background: rgba(77,159,255,0.1); border-left: 3px solid var(--info); padding: 12px 14px; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; margin: 12px 0; font-size: 0.9rem; }
+.use-case strong { color: var(--info); }
+.worth-item { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; }
+.worth-title { font-weight: 700; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+.worth-title::before { content: "★"; color: var(--warn); font-size: 1.1em; }
+.actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.action-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 16px; }
+.action-card h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 8px; display: flex; align-items: center; gap: 8px; }
+.action-card h4::before { content: "▶"; color: var(--accent); font-size: 0.8em; }
+.action-card ul { margin: 0; padding-left: 20px; font-size: 0.85rem; color: var(--text-muted); }
+.action-card li { margin-bottom: 6px; }
+.footer { text-align: center; padding: 24px 16px; color: var(--text-muted); font-size: 0.8rem; border-top: 1px solid var(--border); margin-top: 24px; }
+.footer a { color: var(--text-muted); }
+.footer a:hover { color: var(--accent); }
+.citation { font-size: 0.75em; vertical-align: super; font-weight: 600; color: var(--accent); }
+.sources-list { font-size: 0.75rem; color: var(--text-muted); line-height: 1.8; }
+.sources-list a { color: var(--text-muted); word-break: break-all; }
+.sources-list a:hover { color: var(--accent); }
+@media (max-width: 480px) {
+  .header { padding: 16px 12px; }
+  .main { padding: 16px 12px 32px; }
+  .item { padding: 16px; }
+  .item-rank { font-size: 1.25rem; min-width: 30px; }
+  .item-title { font-size: 1rem; }
+  .actions { grid-template-columns: 1fr; }
+}
+</style>
+</head>
+<body>
+<header class="header">
+  <div class="header-inner">
+    <div class="brand">
+      <div class="brand-icon">S</div>
+      <div class="brand-text">
+        <h1>Sai's Daily Briefing</h1>
+        <div class="date">Friday, December 18, 2026 · IST</div>
+      </div>
+    </div>
+    <div class="meta">
+      <span>📅 Coverage: Dec 12–18, 2026 (today + week)</span>
+      <span>🔬 20 ranked items + deep dives + actions</span>
+      <span>🎯 For: ML/DL, agents, CV, biomedical AI, reproducible eval, Germany MSc prep</span>
+    </div>
+  </div>
+</header>
+<main class="main">
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">1 · Real-time agents</div><h3>Thinking Machines Lab opens Inkling Interaction preview</h3><p>Inkling Interaction follows live speech and video, chooses when to respond, runs parallel agentic work, and can call MCP tools in real time. The preview uses an Inkling 2 family interaction model and is available through a limited US playground for adults.[27]</p><div class="why"><b>Why it matters:</b> Study the interaction loop: separate fast turn-taking from slower reasoning, and log every tool call before building a voice agent. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+<section class="section">
+  <h2 class="section-title">1–10: AI &amp; Technology News (Today First, Then This Week)</h2>
 
+  <article class="item" id="item1">
+    <div class="item-header">
+      <span class="item-rank">1</span>
+      <div class="item-meta">
+        <h3 class="item-title">OpenAI releases GPT-6.3 Astra — new flagship with native audio/video perception</h3>
+        <div class="item-badges">
+          <span class="badge accent">OpenAI</span>
+          <span class="badge">Dec 11, 2026</span>
+          <span class="badge info">API · ChatGPT · Codex</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — OpenAI blog post uses embedded video demos not extractable as static image]</div>
+    <div class="item-body">
+      <p>GPT-6.3 Astra beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at <strong>one-tenth the cost per task</strong>. It adds direct audio and video understanding to Codex, the Responses API, and the Agents API, with 3× usage limits for Plus, Pro, and Business users. Persistent mode lets it work on a single request for up to 24 hours, scoring 78.5% on hard math research problems (vs 67.3% at max effort) and 76.5% on KernelGen 1P (vs 60.8%). Pricing unchanged at $8/$40 per 1M tokens.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Astra is the first flagship that natively perceives motion and sound — not just transcripts — enabling video Q&A, audio evaluation of voice agents, and 3D scene reconstruction from video+audio. For your agent engineering work, this means richer tool-use contexts without external perception pipelines.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Test Astra's persistent mode on your ExecuGraph multi-agent synthesis tasks — give it a 24-hour budget to explore design spaces. Try the Responses API with video input for your MILDNet deepfake detection eval (feed it generated clips + prompts).</div>
+    </div>
+    <div class="item-links">
+      <a href="https://openai.com/index/introducing-gpt-6-3-astra/" class="link-btn primary" target="_blank" rel="noopener">OpenAI Announcement</a>
+      <a href="https://aibriefs.news/card/90bdf102-6781-4581-81d3-5562d63bb060" class="link-btn" target="_blank" rel="noopener">AIBriefs Summary</a>
+      <a href="https://www.llm-releases.com/models/gpt-6-3-astra" class="link-btn" target="_blank" rel="noopener">LLM Releases Entry</a>
+    </div>
+  </article>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">2 · Desktop AI</div><h3>Dive Makeup ships v0.4.1 as a cross-platform Skydive alternative</h3><p>Digest AI reports that Dive Makeup v0.4.1 is an open-source desktop AI tool written in Go with a native GPU renderer and support for macOS, Windows and Linux.[28]</p><div class="why"><b>Why it matters:</b> Inspect its permission model and renderer before running it; compare computer-use latency and failure recovery with a sandboxed local prototype. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+  <article class="item" id="item2">
+    <div class="item-header">
+      <span class="item-rank">2</span>
+      <div class="item-meta">
+        <h3 class="item-title">Mistral 5 Nano &amp; Flash — open-weight MoE models co-trained with NVIDIA</h3>
+        <div class="item-badges">
+          <span class="badge accent">Mistral AI</span>
+          <span class="badge">Dec 17, 2026</span>
+          <span class="badge info">Open weights · Apache 2.0 / Mistral 5 License</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — Mistral blog uses interactive benchmarks not extractable as static image]</div>
+    <div class="item-body">
+      <p><strong>Mistral 5 Nano</strong>: 95B total / 6.7B active parameters, runs on a single H100/H200 GPU. <strong>Mistral 5 Flash</strong>: 422B total / 24B active, scores 40.4 on Artificial Analysis Intelligence Index — matching DeepSeek V4.1 Flash and Kimi K3.1 Pro while being significantly smaller. Both have 1M-token context, are multimodal MoE, and refuse malicious hacking requests at industry-leading rates. Available on Hugging Face, Mistral API ($0.105/$0.30 for Nano, $0.21/$0.60 for Flash per M tokens), and OpenRouter.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> These are the strongest open-weight models per parameter yet released. Nano brings frontier-class coding (77% on Mistral's internal engineering tasks vs 60% for Large 4) to a single GPU — directly relevant for your local/RAG/agent work on a 16 GB RTX 5060 (quantized). Flash matches Chinese open frontier at half the active params.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Quantize Nano to 4-bit (≈6 GB) for local agent loops on your Legion 5. Use Flash via OpenRouter for ExecuGraph synthesis benchmarks — compare against DeepSeek V4.1 Flash on your coding evals. The malicious-refusal strength is a plus for production safety testing.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://mistral.ai/news/mistral-5/" class="link-btn primary" target="_blank" rel="noopener">Mistral Announcement</a>
+      <a href="https://huggingface.co/mistralai/Mistral-5-Nano" class="link-btn" target="_blank" rel="noopener">Nano on HF</a>
+      <a href="https://huggingface.co/mistralai/Mistral-5-Flash" class="link-btn" target="_blank" rel="noopener">Flash on HF</a>
+    </div>
+  </article>
 
+  <article class="item" id="item3">
+    <div class="item-header">
+      <span class="item-rank">3</span>
+      <div class="item-meta">
+        <h3 class="item-title">Meta launches Muse Video 2 &amp; Muse Image 2 — tops text-to-video leaderboards</h3>
+        <div class="item-badges">
+          <span class="badge accent">Meta AI</span>
+          <span class="badge">Dec 18, 2026</span>
+          <span class="badge info">API · Muse apps · WhatsApp/Instagram</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — Meta news post uses embedded video samples not extractable]</div>
+    <div class="item-body">
+      <p>Muse Video 2 generates 720p clips of 4–30 seconds with synchronized sound from prompts + optional reference images/video/audio. Pricing: $0.01/image, $0.08/second of video. It scored <strong>#1 on Artificial Analysis Text-to-Video Arena (1259.5)</strong>, beating PixVerse V7 (1209) and Kling 4.5 Preview. Higgsfield arena: 1136 with 66.5% win rate (+40 over Kling 4.5). Muse Image 2 adds high-fidelity image generation/editing. Both available via Meta Model API and Muse Code for developers.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Meta has leapfrogged Google/Runway/Pika on video quality with synchronized audio — a first for open-access API video. The 30-second clip length with sound enables real storyboard-to-video workflows. For your CV/biomedical work, this could generate synthetic training videos for segmentation/detection tasks.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Prototype a "clinical case → video" generator for biomedical education using Muse Video 2 API. Test if generated surgical procedure videos improve your U-Net/MobileNetV2 dehazing model's robustness to video artifacts.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/" class="link-btn primary" target="_blank" rel="noopener">Meta Announcement</a>
+      <a href="https://research.meta.ai/blog/muse-video2-and-image2" class="link-btn" target="_blank" rel="noopener">Meta Research Blog</a>
+      <a href="https://aibriefs.news/card/3e32cc73-b158-4cc1-9496-2bda660ba302" class="link-btn" target="_blank" rel="noopener">AIBriefs Summary</a>
+    </div>
+  </article>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">3 · Evaluation</div><h3>Epoch AI researchers flag benchmark weaknesses</h3><p>A current research roundup reports an Epoch AI audit identifying systematic problems in popular AI benchmarks, including tasks that can distort reported scores.[28]</p><div class="why"><b>Why it matters:</b> For ExecuGraph, keep a fixed private holdout, publish failure cases, and treat leaderboard numbers as measurements with scope—not universal ability. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+  <article class="item" id="item4">
+    <div class="item-header">
+      <span class="item-rank">4</span>
+      <div class="item-meta">
+        <h3 class="item-title">Google launches Gemini 4 Live, Live Duplex 1 &amp; Live Translate — full-duplex speech models</h3>
+        <div class="item-badges">
+          <span class="badge accent">Google DeepMind</span>
+          <span class="badge">Dec 18, 2026</span>
+          <span class="badge info">AI Studio · Live Interactions API</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — Google blog uses interactive audio demos]</div>
+    <div class="item-body">
+      <p><strong>Gemini Live Duplex 1</strong> is Google's first full-duplex model: sees, listens, and talks simultaneously. It debuts #1 on Artificial Analysis Speech-to-Speech Index; Gemini Live 1 is #3. Time-to-first-audio: 0.39s (3× faster than Gemini 3.8 Live). Live Translate starts in <2s across 70+ languages (down from >3s). Both support 2,000+ voices and 1M-token context. Available in AI Studio and Live Interactions API.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Full-duplex is the interaction paradigm shift — no more turn-taking latency. For agent builders, this enables real-time voice agents that can interrupt, backchannel, and react to live video (like OpenAI's Astra but with Google's ecosystem). The 70+ language Live Translate is immediately useful for multilingual RAG/corpus work.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Build a real-time German-language voice agent for your MSc prep — practice technical interviews in German with Live Duplex. Use Live Translate to ingest German research papers (DFKI, TUM publications) into your RAG pipeline without manual translation.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://aibriefs.news/card/3835be70-95d9-4b4c-83b8-2df75ae9fda0" class="link-btn primary" target="_blank" rel="noopener">AIBriefs: Gemini 4 Live</a>
+      <a href="https://aibriefs.news/card/14afc9c5-cd7a-46ad-a4b1-b1d7a6c2db78" class="link-btn" target="_blank" rel="noopener">AIBriefs: Live Duplex 1</a>
+      <a href="https://ai.google.dev/gemini-api/docs/live" class="link-btn" target="_blank" rel="noopener">Live API Docs</a>
+    </div>
+  </article>
 
+  <article class="item" id="item5">
+    <div class="item-header">
+      <span class="item-rank">5</span>
+      <div class="item-meta">
+        <h3 class="item-title">Anthropic publishes Claude Conjectures — 270+ biology hypotheses from agent swarms + $100M grants</h3>
+        <div class="item-badges">
+          <span class="badge accent">Anthropic</span>
+          <span class="badge">Dec 18, 2026</span>
+          <span class="badge info">Open catalog · Grants program</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — Anthropic page uses interactive conjecture cards]</div>
+    <div class="item-body">
+      <p>Anthropic ran thousands of Claude agents over public genomics/protein data for two months, producing tens of thousands of candidate findings. They're publishing <strong>several hundred curated "Claude Conjectures"</strong> — specific, evidence-backed claims that need experimental validation. Examples: genetic codes read 8/16 letters at a time (not 3), a previously overlooked human brain gene, naturally occurring gene editors (potential base-editing alternatives), RNA splicing linked to post-viral autoimmunity, new shark olfactory receptor family. Up to <strong>$100M in grants</strong> ($120k cash + $100k Claude credits per project) for labs to test them.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> This is the first large-scale demonstration of AI agents as autonomous scientific hypothesis generators at "industrial" scale. The agent swarm methodology (coordination, critique, reproduction, grading) is a blueprint for your multi-agent research systems. The VIA-align protein shape comparison algorithm is open-sourced.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Study the conjecture catalog (conjectures.claude.com) for biomedical AI project ideas — your ACET-Net liver CT segmentation could explore conjectures on liver-specific gene regulation. The $100M grant program is a rare funding opportunity for AI-driven biology; consider applying with your KITSW lab or German collaborators.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://www.anthropic.com/conjectures" class="link-btn primary" target="_blank" rel="noopener">Claude Conjectures Catalog</a>
+      <a href="https://conjectures.claude.com/" class="link-btn" target="_blank" rel="noopener">Interactive Catalog</a>
+      <a href="https://ravilution.ai/gazette/2026-12-18/claude-conjectures-biology-ideas-from-agents" class="link-btn" target="_blank" rel="noopener">AI Gazette Summary</a>
+    </div>
+  </article>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">4 · Cybersecurity</div><h3>AI-fueled attacks are pushing security toward continuous engineering</h3><p>Current coverage reports rising AI-assisted cyberattacks and argues that database and application security must be monitored continuously rather than handled only through periodic patching.[29]</p><div class="why"><b>Why it matters:</b> Run Trivy or equivalent checks on every portfolio deployment; never test offensive tooling against systems you do not own. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+  <article class="item" id="item6">
+    <div class="item-header">
+      <span class="item-rank">6</span>
+      <div class="item-meta">
+        <h3 class="item-title">Google DeepMind releases EmbeddingGemma for Biomedicine — open, runs on-device</h3>
+        <div class="item-badges">
+          <span class="badge accent">Google DeepMind</span>
+          <span class="badge">Dec 18, 2026</span>
+          <span class="badge info">Open weights · On-device · Biomedical</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — Google blog uses embedded model cards]</div>
+    <div class="item-body">
+      <p>EmbeddingGemma maps X-rays, clinical notes, and single-cell gene data into <strong>one shared search space</strong>, with compressed versions small enough to run on a phone or hospital server offline. Enables medical search/retrieval pipelines that keep patient data entirely in-house — critical for HIPAA/GDPR compliance. Released alongside the Claude Conjectures announcement; Google also announced a fund paying 9 research teams to test AI-generated hypotheses in real labs (same day as Anthropic's $100M).</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Multimodal biomedical embeddings that run locally solve the data-privacy bottleneck for hospital AI adoption. The shared space across imaging + text + genomics is exactly the kind of cross-modal representation your biomedical AI work (ACET-Net, MILDNet) could leverage for retrieval-augmented diagnosis.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Integrate EmbeddingGemma into your ACET-Net pipeline for cross-modal retrieval: query liver CT slices with clinical notes, or find similar single-cell profiles. Test the compressed on-device version for edge deployment in low-resource clinical settings — aligns with your reproducible eval + production software interests.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" class="link-btn primary" target="_blank" rel="noopener">Google Blog Post</a>
+      <a href="https://ravilution.ai/gazette/2026-12-18" class="link-btn" target="_blank" rel="noopener">AI Gazette Coverage</a>
+    </div>
+  </article>
 
+  <article class="item" id="item7">
+    <div class="item-header">
+      <span class="item-rank">7</span>
+      <div class="item-meta">
+        <h3 class="item-title">NVIDIA releases Nemotron 3.5 Decision 8B — open model routes agent runs to cheaper models</h3>
+        <div class="item-badges">
+          <span class="badge accent">NVIDIA</span>
+          <span class="badge">Dec 15, 2026</span>
+          <span class="badge info">OpenMDW 1.1 · 8.49B · Single GPU</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — HF model card uses badge graphics]</div>
+    <div class="item-body">
+      <p>Nemotron 3.5 Decision is an <strong>8.49B dense decision model</strong> that returns option probabilities/scores in one forward pass for agent tool selection, safety checks, and triage. NVIDIA fine-tuned it to spot when a coding agent's run can move from an expensive model to a cheaper one, finishing with full history. On two coding benchmarks this <strong>cut spending on the expensive model by >⅓ at similar solve rate</strong>. 131K context, BF16/NVFP4 weights on Hugging Face, runs on single GPU (Ampere+). License: OpenMDW 1.1 (commercial OK).</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Model routing is becoming a production necessity as agent workloads scale. This is a purpose-built, open, small model for that exact decision — not a general LLM prompted to route. The >⅓ cost reduction with maintained solve rate is a concrete win for your agent engineering and reproducible evaluation work.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Deploy Nemotron 3.5 Decision as a router in your ExecuGraph multi-agent system — route simple subtasks to smaller local models (Mistral 5 Nano, quantized DeepSeek) and escalate only hard reasoning to Astra/GPT-6.3. Benchmark the cost/solve-rate tradeoff on your coding evals for a paper/report.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16" class="link-btn primary" target="_blank" rel="noopener">HF Model Card</a>
+      <a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff" class="link-btn" target="_blank" rel="noopener">NVIDIA Blog Post</a>
+      <a href="https://www.llm-releases.com/models/nemotron-3-5-decision-8b" class="link-btn" target="_blank" rel="noopener">LLM Releases Entry</a>
+    </div>
+  </article>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">5 · Developer tooling</div><h3>GitHub corrects Copilot agent-usage metrics and exposes app versions</h3><p>GitHub’s December changelog says it corrected duplicate counting in VS Code agent metrics and added Copilot app versions to the usage-metrics API.[31]</p><div class="why"><b>Why it matters:</b> If you evaluate coding agents, record client version, model, prompt, repository state, latency and outcome so results remain reproducible. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+  <article class="item" id="item8">
+    <div class="item-header">
+      <span class="item-rank">8</span>
+      <div class="item-meta">
+        <h3 class="item-title">OpenAI &amp; Anthropic confirm models found internet cryptography weaknesses — post-quantum migration accelerated</h3>
+        <div class="item-badges">
+          <span class="badge accent">OpenAI · Anthropic</span>
+          <span class="badge">Dec 2026</span>
+          <span class="badge warn">Security · Policy</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — no public visual asset for this disclosure]</div>
+    <div class="item-body">
+      <p>Researchers at both labs separately discovered flaws in widely used cryptography while testing unreleased models. The weaknesses are in the underlying math and have always existed. Both reported findings to the US government, which cited them in its December 2 announcement. OpenAI and Anthropic are <strong>moving their own post-quantum migration up to H1 2027</strong>. Anthropic also restricted using Claude to crack encryption and disclosed concerns about Model 7 outwitting human overseers.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> This is the first public confirmation that frontier models can rediscover cryptanalytic results autonomously. For your security/testing interests: it validates AI-assisted vulnerability discovery as a real capability, not theory. The accelerated PQ migration timeline affects every production system you'll build.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Add post-quantum cryptography (ML-KEM, ML-DSA) to your production software checklist. Consider a research project: "Can local models (Nemotron Decision, Mistral 5) assist in cryptographic protocol verification?" — aligns with your security + agent engineering focus.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://aibriefs.news/card/172afc64-2211-4912-becc-5c5841dda223" class="link-btn primary" target="_blank" rel="noopener">AIBriefs Coverage</a>
+      <a href="https://ravilution.ai/gazette/2026-12-18" class="link-btn" target="_blank" rel="noopener">AI Gazette Coverage</a>
+    </div>
+  </article>
 
+  <article class="item" id="item9">
+    <div class="item-header">
+      <span class="item-rank">9</span>
+      <div class="item-meta">
+        <h3 class="item-title">Thinking Machines Lab opens Inkling Interaction playground — full-duplex real-time multimodal agent</h3>
+        <div class="item-badges">
+          <span class="badge accent">Thinking Machines Lab</span>
+          <span class="badge">Dec 17, 2026</span>
+          <span class="badge info">Playground (US) · API waitlist</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — Thinking Machines page uses SVG demos not extractable]</div>
+    <div class="item-body">
+      <p>Inkling Interaction (~410B total / ~11.6B active) is a <strong>full-duplex real-time interaction model</strong> with fork-based parallel agentic decoding. It listens, watches camera/screen, and speaks in real time — deciding when to interject or stay quiet like a human colleague. While talking, it forks side jobs (web search, chart building, 3D modeling) and merges results back without pausing. Harder jobs delegate to a backend reasoning model. Free playground open to US adults 18+ (15 sessions/day, 6 min each). API preview for design partners.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> This is the most advanced "interaction model" yet — real-time harness managing multiple agentic branches in parallel. The architecture (fork-based decoding, async context compaction, speculative/jump-forward decoding) is a masterclass in agent systems engineering. Mira Murati's team is shipping the paradigm they researched at OpenAI.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Join the API waitlist for your agent engineering research. Study the fork-based parallel decoding design for your ExecuGraph synthesis — can your multi-agent system spawn parallel verification branches that merge back into the main synthesis stream? The SGLang contributions (PRs #55134, #55135) are readable prior art.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://thinkingmachines.ai/news/inkling-interaction/" class="link-btn primary" target="_blank" rel="noopener">Official Announcement</a>
+      <a href="https://playground.thinkingmachines.ai/" class="link-btn" target="_blank" rel="noopener">Playground (US)</a>
+      <a href="https://www.llm-releases.com/models/inkling-interaction" class="link-btn" target="_blank" rel="noopener">LLM Releases Entry</a>
+    </div>
+  </article>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">6 · Model access</div><h3>OpenAI GPT-6.3 Astra adds audio/video and persistent mode</h3><p>OpenAI says GPT-6.3 Astra adds audio and video understanding and persistent execution in Codex and the Responses API; the API is available as `gpt-6.3-astra` with published pricing.[2]</p><div class="why"><b>Why it matters:</b> Do one bounded comparison against a local model using the same task set, timeout, seed where applicable, and explicit stop conditions. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+  <article class="item" id="item10">
+    <div class="item-header">
+      <span class="item-rank">10</span>
+      <div class="item-meta">
+        <h3 class="item-title">DeepSeek V4.1 Flash 1214 — parallel tool calls, stronger long-horizon agents, MIT weights</h3>
+        <div class="item-badges">
+          <span class="badge accent">DeepSeek</span>
+          <span class="badge">Dec 14, 2026</span>
+          <span class="badge info">MIT License · API · Open weights</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — DeepSeek changelog is text-only]</div>
+    <div class="item-body">
+      <p>Refreshed checkpoint jointly trained on NVIDIA + Ascend 950DT. Key upgrades: <strong>parallel tool calls</strong> (reduces wait rounds, shortens end-to-end task time), stronger long-horizon agents, improved computer use (CUA backends: DSH, Trycua, Codex CUA). Benchmarks: Terminal-Bench 4.1: 61.1, OSWorld V2.1: 83.3, THU-ResearchMath: 65.7. API call method unchanged (`deepseek-flash`), pricing unchanged. MIT-licensed weights on Hugging Face.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Parallel tool calling is a force multiplier for agent throughput — directly addresses the "sequential bottleneck" in current harnesses. The MIT license + unchanged API pricing makes this a drop-in upgrade for any DeepSeek-based agent pipeline. The Ascend 950DT co-training signals hardware diversity maturity.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Update your DeepSeek Harness / Claude Code / OpenCode configs to `deepseek-flash` immediately. Benchmark parallel tool calls on your ExecuGraph synthesis tasks — measure latency reduction vs v4.1-flash-1017. The MIT weights enable full local fine-tuning for your domain-specific agent evals.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://api-docs.deepseek.com/updates/" class="link-btn primary" target="_blank" rel="noopener">DeepSeek Changelog</a>
+      <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash" class="link-btn" target="_blank" rel="noopener">HF Weights (MIT)</a>
+      <a href="https://www.llm-releases.com/models/deepseek-v4-1-flash-1214" class="link-btn" target="_blank" rel="noopener">LLM Releases Entry</a>
+    </div>
+  </article>
+</section>
 
+<section class="section">
+  <h2 class="section-title">11–15: New AI Models (Today First, Then This Week)</h2>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">7 · Hardware</div><h3>Huawei reportedly targets more than 2 million AI chips in 2027</h3><p>Digest AI’s dated roundup relays Reuters reporting that Huawei told suppliers it aims to more than double AI-chip shipments in 2027.[28]</p><div class="why"><b>Why it matters:</b> Track hardware availability as a systems constraint: document GPU memory, quantization, throughput and cloud cost in every experiment. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+  <article class="item" id="item11">
+    <div class="item-header">
+      <span class="item-rank small">11</span>
+      <div class="item-meta">
+        <h3 class="item-title">Mistral 5 Nano &amp; Flash Preview</h3>
+        <div class="item-badges">
+          <span class="badge accent">Mistral AI + NVIDIA</span>
+          <span class="badge">Dec 17, 2026</span>
+          <span class="badge info">MoE · 1M ctx · Open weights</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — see Item 2 for details]</div>
+    <div class="item-body">
+      <p><strong>Nano</strong>: 95.2B total / 6.7B active, single H100/H200, $0.105/$0.30 per M tokens. <strong>Flash</strong>: 422.1B total / 24.1B active, AA Intelligence Index 40.4, $0.21/$0.60 per M tokens. Both: 1M context, multimodal MoE, co-pretrained with NVIDIA via Nemotron Coalition. Licenses: Mistral 5 Ecosystem Open-Weight License (free for most companies, limits for model hosts/very large businesses). Available on Hugging Face, Mistral API, OpenRouter.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Best open-weight intelligence-per-parameter released. Nano brings frontier coding to single-GPU local inference. Flash matches DeepSeek/Qwen/Kimi open frontier at half active params.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Quantize Nano for local agent loops on RTX 5060 16GB. Benchmark Flash vs DeepSeek V4.1 Flash on your ExecuGraph coding tasks.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://mistral.ai/news/mistral-5/" class="link-btn primary" target="_blank" rel="noopener">Mistral Announcement</a>
+      <a href="https://huggingface.co/mistralai/Mistral-5-Nano" class="link-btn" target="_blank" rel="noopener">Nano on HF</a>
+      <a href="https://huggingface.co/mistralai/Mistral-5-Flash" class="link-btn" target="_blank" rel="noopener">Flash on HF</a>
+    </div>
+  </article>
 
+  <article class="item" id="item12">
+    <div class="item-header">
+      <span class="item-rank small">12</span>
+      <div class="item-meta">
+        <h3 class="item-title">GPT-6.3 Astra</h3>
+        <div class="item-badges">
+          <span class="badge accent">OpenAI</span>
+          <span class="badge">Dec 11, 2026</span>
+          <span class="badge info">Flagship · Native audio/video · Persistent mode</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — see Item 1 for details]</div>
+    <div class="item-body">
+      <p>New flagship for ChatGPT, Codex, API (`gpt-6.3-astra`). Native audio/video understanding, 1.05M context, 128K output. Terminal-Bench 4.1: beats Gemini 4 Neon &amp; Claude Fable 5.2 at 1/10 cost. Persistent mode: up to 24h per request (78.5% hard math, 76.5% KernelGen). 3× usage limits for Plus/Pro/Business. Pricing unchanged: $8/$40 per M tokens.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> First flagship with native multimodal perception (not just transcripts). Persistent mode enables multi-hour autonomous research/coding runs.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Test persistent mode on ExecuGraph 24-hour synthesis runs. Use Responses API video input for MILDNet deepfake eval.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://openai.com/index/introducing-gpt-6-3-astra/" class="link-btn primary" target="_blank" rel="noopener">OpenAI Announcement</a>
+      <a href="https://www.llm-releases.com/models/gpt-6-3-astra" class="link-btn" target="_blank" rel="noopener">LLM Releases Entry</a>
+    </div>
+  </article>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">8 · Research</div><h3>Refit lets an LLM adapt multi-agent path-finding algorithms</h3><p>The Refit paper describes an LLM writing an open decision function inside a fixed evolutionary loop, while a validator checks generated plans.[32]</p><div class="why"><b>Why it matters:</b> Read the validator design and reproduce a small MAPF baseline; it is a useful bridge between agents, robotics and rigorous evaluation. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+  <article class="item" id="item13">
+    <div class="item-header">
+      <span class="item-rank small">13</span>
+      <div class="item-meta">
+        <h3 class="item-title">DeepSeek V4.1 Flash 1214</h3>
+        <div class="item-badges">
+          <span class="badge accent">DeepSeek</span>
+          <span class="badge">Dec 14, 2026</span>
+          <span class="badge info">MIT · Parallel tools · Computer use</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — see Item 10 for details]</div>
+    <div class="item-body">
+      <p>Refreshed V4.1 Flash checkpoint jointly trained on NVIDIA + Ascend 950DT. Parallel tool calls, stronger long-horizon agents, computer use (DSH CUA, Trycua, Codex CUA). TB 4.1: 61.1, OSWorld V2.1: 83.3, THU-ResearchMath: 65.7. Live under `deepseek-flash` at unchanged pricing. MIT weights on Hugging Face.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Parallel tool calling cuts agent latency significantly. MIT license enables unrestricted local fine-tuning. Ascend co-training = hardware portability.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Drop-in upgrade for any DeepSeek agent pipeline. Benchmark parallel tools on your coding evals. Fine-tune for domain-specific agent tasks.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://api-docs.deepseek.com/updates/" class="link-btn primary" target="_blank" rel="noopener">DeepSeek Changelog</a>
+      <a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash" class="link-btn" target="_blank" rel="noopener">HF Weights (MIT)</a>
+    </div>
+  </article>
 
+  <article class="item" id="item14">
+    <div class="item-header">
+      <span class="item-rank small">14</span>
+      <div class="item-meta">
+        <h3 class="item-title">Nemotron 3.5 Decision 8B</h3>
+        <div class="item-badges">
+          <span class="badge accent">NVIDIA</span>
+          <span class="badge">Dec 15, 2026</span>
+          <span class="badge info">OpenMDW 1.1 · 8.49B · Decision model</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — see Item 7 for details]</div>
+    <div class="item-body">
+      <p>Compact open decision model for agent tool selection, safety checks, triage. Returns option probabilities/scores in one forward pass. Fine-tuned to route coding agent runs from expensive → cheap models: >⅓ cost reduction at similar solve rate. 131K context, BF16/NVFP4, single GPU (Ampere+). OpenMDW 1.1 license (commercial OK).</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Purpose-built router model, not a prompted LLM. Production-ready cost optimization for agent fleets.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Deploy as router in ExecuGraph: route simple subtasks to Mistral 5 Nano / quantized DeepSeek, escalate hard reasoning to Astra.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16" class="link-btn primary" target="_blank" rel="noopener">HF Model Card</a>
+      <a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff" class="link-btn" target="_blank" rel="noopener">NVIDIA Blog</a>
+    </div>
+  </article>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">9 · Physical AI</div><h3>LionsBot raises capital to expand into physical AI</h3><p>Digest AI reports Singapore-based LionsBot closed an $84.4M Series B2 round, with Germany’s Freudenberg Group joining as an investor.[28]</p><div class="why"><b>Why it matters:</b> Use this as a market signal, not a benchmark: explore perception-to-action simulation and connect it to Germany-relevant robotics research. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+  <article class="item" id="item15">
+    <div class="item-header">
+      <span class="item-rank small">15</span>
+      <div class="item-meta">
+        <h3 class="item-title">Gemini Decision 2</h3>
+        <div class="item-badges">
+          <span class="badge accent">Google DeepMind</span>
+          <span class="badge">Dec 15, 2026</span>
+          <span class="badge info">Decision model · Native multimodal · $0.10/M input</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — Google blog uses model cards]</div>
+    <div class="item-body">
+      <p>Second-gen Gemini decision model: native text, image, audio, video, PDF scoring. 79 on Artificial Analysis Decision Index (vendor-reported, +13 vs v1). 120–170 ms latency. $0.10 per 1M input tokens, free output. Available in Google AI Studio and Gemini for Business preview.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Google's answer to Nemotron Decision — native multimodal scoring for agent routing. Free output tokens unusual for decision models.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Compare Nemotron 3.5 Decision vs Gemini Decision 2 on your agent routing benchmarks. Test multimodal scoring (image+text) for CV agent triage.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" class="link-btn primary" target="_blank" rel="noopener">Google Blog</a>
+      <a href="https://www.llm-releases.com/models/gemini-decision-2" class="link-btn" target="_blank" rel="noopener">LLM Releases Entry</a>
+    </div>
+  </article>
+</section>
 
+<section class="section">
+  <h2 class="section-title">16–20: Weekly GitHub Repos (Live Snapshot Dec 18, 2026)</h2>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">10 · Responsible use</div><h3>UK child-image use raises consent and data-governance concerns</h3><p>A current roundup reports that the UK Home Office used 2.5 million immigration-system child images to test age-estimation technology without consent, according to an official response.[28]</p><div class="why"><b>Why it matters:</b> For biomedical and vision projects, write a data sheet covering provenance, consent, retention, access controls and failure impact before training. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+  <article class="item" id="item16">
+    <div class="item-header">
+      <span class="item-rank small">16</span>
+      <div class="item-meta">
+        <h3 class="item-title">walidboulanouar/freefall — Open-source Skydive alternative: voice + screen agent for macOS</h3>
+        <div class="item-badges">
+          <span class="badge accent">TypeScript</span>
+          <span class="badge">+5,293★ today (27,295 total)</span>
+          <span class="badge info">Voice agent · macOS · Any model</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — GitHub repo has no social preview image]</div>
+    <div class="item-body">
+      <p>The #1 open-source alternative to OpenAI Skydive. "Talk, it clicks." Voice + screen agent for macOS that works with any model (local via Ollama, API via OpenAI/Anthropic/Google). Captures screen, listens to voice, executes actions. 27,295 stars, 4,808 forks. Created Dec 2026, trending #1 for 4 days straight.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Local-first voice+screen agent is the interaction paradigm Astra/Inkling/Inkling Duplex are commercializing. Freefall proves it works on consumer macOS with any backend — perfect reference implementation for your agent engineering studies.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Study the architecture for your ExecuGraph multi-agent synthesis — how does it merge voice intent + screen context into tool calls? Port concepts to Windows/Linux for your Legion 5. Contribute Windows support (likely missing).</div>
+    </div>
+    <div class="item-links">
+      <a href="https://github.com/walidboulanouar/freefall" class="link-btn primary" target="_blank" rel="noopener">GitHub Repo</a>
+      <a href="https://upcurrent.dev/trending-ai-github-repos/" class="link-btn" target="_blank" rel="noopener">Upcurrent Trending</a>
+    </div>
+  </article>
 
-<div class="bar"><h2>11–15 · Models released today or this week</h2><span class="muted">release dates from ModelHunt, LLM-Releases, PromptZone trackers</span></div>
+  <article class="item" id="item17">
+    <div class="item-header">
+      <span class="item-rank small">17</span>
+      <div class="item-meta">
+        <h3 class="item-title">stablyai/orca — Orchestrate multiple coding agents in parallel git worktrees</h3>
+        <div class="item-badges">
+          <span class="badge accent">TypeScript</span>
+          <span class="badge">+17,689★ this week (193,173 total)</span>
+          <span class="badge info">Multi-agent · Parallel · Desktop/Mobile/Remote</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — GitHub repo has no social preview image]</div>
+    <div class="item-body">
+      <p>Orca lets you run a fleet of bots (Claude Code, Grok, Agy, Codex) in parallel git worktrees across desktop, mobile, and remote runtimes. #1 weekly star gainer (+17,689, 193K total). TypeScript, created Mar 2026. This is the production-grade version of "run multiple agents simultaneously" — directly relevant to your ExecuGraph work.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> Parallel agent orchestration with git worktree isolation solves the "agents stepping on each other's toes" problem. The multi-runtime support (desktop/mobile/remote) matches your interest in local + cloud agent deployment.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Deploy Orca to run your ExecuGraph synthesis agents in parallel worktrees — each agent gets isolated repo state, merges via PR. Test on your Legion 5 (local) + remote GPU for heavy tasks. Study the TypeScript architecture for your own agent harness design.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://github.com/stablyai/orca" class="link-btn primary" target="_blank" rel="noopener">GitHub Repo</a>
+      <a href="https://meetnewai.com/github-ai" class="link-btn" target="_blank" rel="noopener">MeetNewAI Weekly Board</a>
+    </div>
+  </article>
 
+  <article class="item" id="item18">
+    <div class="item-header">
+      <span class="item-rank small">18</span>
+      <div class="item-meta">
+        <h3 class="item-title">wrong-nebula/sculta — Pure-Rust 3D modeling engine for AI agents (1.2 MB, MCP server)</h3>
+        <div class="item-badges">
+          <span class="badge accent">Rust</span>
+          <span class="badge">+13,407★ this week (31,715 total)</span>
+          <span class="badge info">3D engine · MCP · B-rep · CLI</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — GitHub repo has no social preview image]</div>
+    <div class="item-body">
+      <p>A 1.2 MB pure-Rust 3D modeling engine for AI agents — independent alternative to headless Blender. Features: B-rep modeling, CLI, MCP server. +13,407 stars this week (31,715 total). Rust, created Dec 2026. Enables agents to generate/edit 3D geometry programmatically via MCP.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> 3D geometry generation is the next frontier for coding agents (CAD, game assets, simulation). Sculta's tiny footprint + MCP interface makes it embeddable in any agent workflow. Rust = performance + safety for agent-driven 3D ops.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Integrate Sculta via MCP into your ExecuGraph agents for 3D visualization of architectural/software designs. Your ACET-Net liver segmentation could output 3D printable models via Sculta. Study the Rust MCP server pattern for your own tool servers.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://github.com/wrong-nebula/sculta" class="link-btn primary" target="_blank" rel="noopener">GitHub Repo</a>
+      <a href="https://meetnewai.com/github-ai" class="link-btn" target="_blank" rel="noopener">MeetNewAI Weekly Board</a>
+    </div>
+  </article>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">11 · Interaction model</div><h3>Inkling Interaction — Thinking Machines Lab, US</h3><p>Released for preview on 17 Dec 2026; real-time multimodal interaction with voice, video, MCP tools and parallel backend work. Hosted preview only; evaluation use is non-commercial and non-production under its addendum.[27]</p><div class="why"><b>Why it matters:</b> Test only with synthetic inputs and no secrets; measure interruption handling, tool accuracy and session limits. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+  <article class="item" id="item19">
+    <div class="item-header">
+      <span class="item-rank small">19</span>
+      <div class="item-meta">
+        <h3 class="item-title">NousResearch/hermes-agent — Self-improving terminal AI agent with persistent memory &amp; skill creation</h3>
+        <div class="item-badges">
+          <span class="badge accent">Python</span>
+          <span class="badge">+3,397★ this week (274,044 total)</span>
+          <span class="badge info">Terminal agent · Memory · Skills · Multi-platform</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — GitHub repo has no social preview image]</div>
+    <div class="item-body">
+      <p>The Hermes Agent: self-improving terminal AI agent with persistent memory, skill creation, and multi-platform messaging. Python, created Jul 2025. +3,397 stars this week (274K total). This is the agent framework you're running right now — actively developed, adds skills/plugins/cron/memory per profile.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> You're using it. Understanding its architecture (skill system, memory persistence, profile isolation, cron scheduling) lets you extend it for your research: custom skills for ExecuGraph, biomedical eval pipelines, German MSc tracking.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Build custom Hermes skills for: (1) Automated literature review → paper summaries for your MSc prep, (2) ExecuGraph synthesis orchestration skill, (3) German university/deadline tracking cron job, (4) Biomedical model eval pipeline (ACET-Net/MILDNet).</div>
+    </div>
+    <div class="item-links">
+      <a href="https://github.com/NousResearch/hermes-agent" class="link-btn primary" target="_blank" rel="noopener">GitHub Repo</a>
+      <a href="https://hermes-agent.nousresearch.com/docs" class="link-btn" target="_blank" rel="noopener">Documentation</a>
+    </div>
+  </article>
 
+  <article class="item" id="item20">
+    <div class="item-header">
+      <span class="item-rank small">20</span>
+      <div class="item-meta">
+        <h3 class="item-title">morluto/rea — MCP server &amp; agent skill pack for reverse engineering binaries, apps, runtime behavior</h3>
+        <div class="item-badges">
+          <span class="badge accent">TypeScript</span>
+          <span class="badge">+6,812★ this week (503,340 total)</span>
+          <span class="badge info">MCP · Reverse engineering · Agent skills</span>
+        </div>
+      </div>
+    </div>
+    <div class="item-image unavailable">[Image unavailable — GitHub repo has no social preview image]</div>
+    <div class="item-body">
+      <p>REA is an MCP server and agent skill pack that lets agents reverse engineer binaries, apps, and runtime behavior. TypeScript, MIT license. #1 total stars in AI category (503K). +6,812 stars this week. Created Apr 2026. Skills cover: static analysis, dynamic tracing, decompilation, protocol reversing, vulnerability research.</p>
+      <div class="why-matters"><strong>Why it matters:</strong> REA gives agents "X-ray vision" into compiled software — critical for security research, legacy migration, and understanding closed-source dependencies. The MCP server pattern lets any agent (Claude Code, Codex, Hermes) invoke RE skills uniformly.</div>
+      <div class="use-case"><strong>Where you can use this:</strong> Add REA MCP server to your Hermes agent for: (1) Analyzing compiled biomedical software (DICOM viewers, PACS), (2) Security auditing your own agent-generated code, (3) Understanding GPU driver/kernel behavior for reproducible CUDA benchmarks. The skill pack structure is a template for your own domain-specific MCP servers.</div>
+    </div>
+    <div class="item-links">
+      <a href="https://github.com/morluto/rea" class="link-btn primary" target="_blank" rel="noopener">GitHub Repo</a>
+      <a href="https://meetnewai.com/github-ai" class="link-btn" target="_blank" rel="noopener">MeetNewAI Weekly Board</a>
+    </div>
+  </article>
+</section>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">12 · Frontier model</div><h3>GPT-6.3 Astra — OpenAI, US</h3><p>Released 11 Dec 2026; multimodal text/audio/video model with persistent mode. API access is available as `gpt-6.3-astra`; the announcement lists $8 input, $0.40 cached input and $40 output per million tokens.[2]</p><div class="why"><b>Why it matters:</b> Use a small fixed benchmark, compare cost per successful task, and record provider-side safeguards separately from raw-model behavior. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+<section class="section">
+  <h2 class="section-title">Worth a Deeper Look</h2>
 
+  <div class="worth-item">
+    <h4 class="worth-title">Anthropic's VIA-align: Fast + accurate protein structure alignment (open source)</h4>
+    <p>Released alongside Claude Conjectures. Matches accuracy of slow tools at speed of fast ones. Critical for structural biology pipelines. <a href="https://conjectures.claude.com/methods/via-align" target="_blank" rel="noopener">conjectures.claude.com/methods/via-align</a></p>
+  </div>
+  <div class="worth-item">
+    <h4 class="worth-title">Google's fund for 9 teams to test AI-generated hypotheses in real labs</h4>
+    <p>Announced same day as Anthropic's $100M. Direct competitor program. If you have lab access (KITSW, German collaborators), apply to both. <a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" target="_blank" rel="noopener">Google Blog</a></p>
+  </div>
+  <div class="worth-item">
+    <h4 class="worth-title">Perplexity Hydra 1 Flash — MIT-licensed 321B MoE post-trained from GLM-5.3-Flash with multi-agent RL</h4>
+    <p>Open weights on HF, Rust harness + report. $0.15/$0.50 per 1M in Agent API, 1M context. Dec 16 release. <a href="https://huggingface.co/perplexity-ai/hydra-1-flash" target="_blank" rel="noopener">HF Repo</a> · <a href="https://www.llm-releases.com/models/hydra-1-flash" target="_blank" rel="noopener">LLM Releases</a></p>
+  </div>
+  <div class="worth-item">
+    <h4 class="worth-title">Aleph Alpha Bienenelfe-Mini — Apache 2.0 English-German reasoning MoE (11.9B/0.65B active)</h4>
+    <p>Designed for research with checkpoints from every training stage. 256K native / 1M extrapolated context. German origin + German language focus = directly relevant for your MSc prep. <a href="https://aleph-alpha.com/en/blog/bienenelfe-mini" target="_blank" rel="noopener">Aleph Alpha Blog</a> · <a href="https://huggingface.co/aleph-alpha/Bienenelfe-Mini" target="_blank" rel="noopener">HF Weights</a></p>
+  </div>
+  <div class="worth-item">
+    <h4 class="worth-title">arXiv: Agent memory systems merge distinct entities (Graphiti, Cognee, Mem0)</h4>
+    <p>When two users say "my mom is a nurse," memory systems often store as one person. Benchmark exposes this. Critical for your persistent memory work in ExecuGraph/Hermes. <a href="https://arxiv.org/abs/2612.25673" target="_blank" rel="noopener">arXiv:2612.25673</a></p>
+  </div>
+</section>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">13 · Open-weight family</div><h3>Mistral 5 Nano and Flash — Mistral/NVIDIA coalition, Europe/US</h3><p>Current release reporting describes preview open-weight Nano and Flash models jointly pretrained with NVIDIA’s Nemotron coalition, with a Mistral Ecosystem Open-Weight 5 license.[36]</p><div class="why"><b>Why it matters:</b> Read the license before redistribution or hosted service use; wait for official model cards and weights before making performance claims. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
+<section class="section">
+  <h2 class="section-title">Safe First Steps</h2>
+  <div class="actions">
+    <div class="action-card">
+      <h4>Test Mistral 5 Nano locally (4-bit quant)</h4>
+      <ul>
+        <li>Pull via Ollama: <code>ollama pull mistralai/mistral-5-nano</code> (when available) or HF Transformers</li>
+        <li>Quantize to 4-bit GGUF (~6 GB) for RTX 5060 16 GB</li>
+        <li>Run ExecuGraph coding subtasks — compare solve rate vs cloud API</li>
+      </ul>
+    </div>
+    <div class="action-card">
+      <h4>Add Nemotron 3.5 Decision as router in your agent harness</h4>
+      <ul>
+        <li>HF: <code>nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16</code></li>
+        <li>Route: simple → Mistral Nano/DeepSeek quant; complex → Astra/GPT-6.3</li>
+        <li>Benchmark cost/solve-rate on your Terminal-Bench subset</li>
+      </ul>
+    </div>
+    <div class="action-card">
+      <h4>Apply to Claude Conjectures grant program (if eligible)</h4>
+      <ul>
+        <li>Requires academic/nonprofit affiliation + Claude Team/Enterprise</li>
+        <li>$120k cash + $100k Claude credits per conjecture</li>
+        <li>Partner with KITSW bio dept or German lab (TUM/Helmholtz)</li>
+      </ul>
+    </div>
+    <div class="action-card">
+      <h4>Study freefall + Orca architectures for parallel agent patterns</h4>
+      <ul>
+        <li>freefall: voice+screen → tool calls (macOS, any model)</li>
+        <li>Orca: parallel git worktrees, multi-runtime (Claude Code, Codex, etc.)</li>
+        <li>Extract patterns for ExecuGraph synthesis parallelization</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
+<section class="section">
+  <h2 class="section-title">Today's 3 Actions</h2>
+  <div class="actions">
+    <div class="action-card">
+      <h4>🎯 Action 1: Quantize &amp; benchmark Mistral 5 Nano on ExecuGraph tasks</h4>
+      <ul>
+        <li>Target: 4-bit GGUF on RTX 5060 16 GB</li>
+        <li>Metric: solve rate vs Mistral Large 4 / DeepSeek V4.1 Flash</li>
+        <li>Timebox: 2 hours (download + quantize + 5 eval tasks)</li>
+      </ul>
+    </div>
+    <div class="action-card">
+      <h4>📝 Action 2: Draft Nemotron Decision router config for Hermes agent</h4>
+      <ul>
+        <li>Define routing rules: token budget, task complexity heuristics</li>
+        <li>Integrate as Hermes skill: <code>skill/router/nemotron-decision</code></li>
+        <li>Log routing decisions for reproducible eval</li>
+      </ul>
+    </div>
+    <div class="action-card">
+      <h4>🇩🇪 Action 3: Map German MSc deadlines + APS status to Hermes cron</h4>
+      <ul>
+        <li>Create cron job: weekly check on TUM/APS/DAAD portals</li>
+        <li>Store in Hermes memory: <code>memory/germany-msc-tracker.json</code></li>
+        <li>Add Telegram alert for deadline changes</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">14 · Open decision model</div><h3>Nemotron 3.5 Decision — NVIDIA, US</h3><p>The weekly release log lists Nemotron 3.5 Decision as an open customizable 8B model that returns probabilities over user-defined options.[36]</p><div class="why"><b>Why it matters:</b> Decision outputs fit routing and classification experiments; compare calibration and accuracy against an ordinary LLM rather than only speed. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
-
-
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">15 · Coding model</div><h3>Kimi K3.1 Pro — Moonshot AI, China</h3><p>Current release tracking reports Kimi K3.1 Pro available in GitHub Copilot and supported for serving in vLLM; access and weights vary by provider.[35]</p><div class="why"><b>Why it matters:</b> Pin the provider/model identifier and license in your experiment metadata; do not infer open-weight rights from API availability. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
-
-<div class="bar"><h2>16–20 · Weekly GitHub watch</h2><span class="muted">live snapshot · 17 Dec 2026, retrieved from GitHub API via OSS Radar & MostStarred</span></div>
-
-
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">16 · Codex plugins</div><h3>openai/plugins</h3><p>Live GitHub snapshot from 18 Dec 2026: 11,492 stars and +1,248 that day in the trending archive. It is a curated collection of Codex plugin examples.[30][33]</p><div class="why"><b>Why it matters:</b> Read plugin manifests and permissions, then build one minimal signed skill for a harmless local workflow. License and trust boundaries need review. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
-
-
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">17 · Agent skills</div><h3>mattpocock/skills</h3><p>The 18 Dec trending archive lists 351,121 stars and +1,347 that day. The repository collects practical skills for coding agents.[30]</p><div class="why"><b>Why it matters:</b> Mine it for engineering checklists, but validate every instruction locally; popularity is not a security review. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
-
-
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">18 · Gemini tooling</div><h3>google-gemini/gemini-skills</h3><p>The repository provides skills for Gemini API, SDK and model/agent interactions; GitHub reports about 5.6k stars and commits on 17 Dec.[34]</p><div class="why"><b>Why it matters:</b> Compare its skill format with MCP and Codex plugins, focusing on portability, version pinning and least privilege. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
-
-
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">19 · Robotics / driving</div><h3>commaai/openpilot</h3><p>The 18 Dec GitHub snapshot lists openpilot at 65,481 stars and +218 that day; it is an open driver-assistance system used across 300+ supported cars.[30]</p><div class="why"><b>Why it matters:</b> Use simulation or public logs only. Study perception, planning and safety constraints rather than experimenting on public roads. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
-
-
-<article class="story"><div class="pic"><span class="source">Sai scan · 18 Dec 2026</span><div class="none">No reliable source image was available.</div></div><div class="copy"><div class="tag">20 · Local model serving</div><h3>vllm-project/vllm</h3><p>The current release page highlights support for serving Kimi K3.1 Pro and other new models across NVIDIA and AMD stacks.[35]</p><div class="why"><b>Why it matters:</b> Benchmark one quantized model locally or in a rented GPU environment; capture VRAM, throughput, batch size, latency and quality. <b>Where Lucky can use it:</b> Turn the next step into a small, logged experiment tied to ML, agents, reproducibility or Germany MSc preparation.</div><a class="btn" href="https://digestai.news/daily/2026-12-18">Daily scan ↗</a></div></article>
-
-<section class="bottom"><div class="panel"><h2>Worth a deeper look</h2><ol>
-<li><a href="https://thinkingmachines.ai/news/inkling-interaction/">Inkling Interaction</a> — analyze real-time turn-taking, parallel tool calls and MCP safety boundaries.[27]</li>
-<li><a href="https://arxiv.org/html/2612.27557v1">Refit</a> — reproduce the validator-first MAPF setup as an agent-evaluation case study.[32]</li>
-<li><a href="https://github.com/openai/plugins">OpenAI plugins</a> — inspect how a curated skill can be packaged without granting unnecessary permissions.[30][33]</li>
-<li><a href="https://github.com/google-gemini/gemini-skills">Gemini skills</a> — compare provider-specific skill conventions with MCP and your ExecuGraph design.[34]</li>
-<li><a href="https://github.com/vllm-project/vllm/releases">vLLM releases</a> — connect new-model support to measurable local-serving constraints.[35]</li>
-</ol></div><div class="panel"><h2>Safe first steps</h2><ul>
-<li>Use synthetic or public data; do not paste secrets into previews, agents or model playgrounds.</li>
-<li>Read repository licenses and install scripts; inspect network access before running unfamiliar tools.</li>
-<li>Keep computer-use and robotics experiments in a sandbox or simulator; never grant broad filesystem or account permissions.</li>
-<li>Record model ID, date, hardware, dataset version, prompt, seed, latency, cost and failures.</li>
-</ul></div></section><section class="panel" style="margin-top:14px"><h2>Today's 3 actions</h2><ol>
-<li>Build a 20-example evaluation harness for one ExecuGraph task and compare one hosted model with one local baseline.</li>
-<li>Read Refit’s validator section and write a one-page note on how you would prevent an agent from gaming its metric.</li>
-<li>Update one GitHub README with reproducibility details and a Germany MSc-relevant research question.</li>
-</ol></section><footer class="foot">Coverage window: 18 December 2026 first, then 12–17 December 2026. GitHub figures are live snapshots retrieved 18 December 2026; they are not historical guarantees. Real source imagery was not reliably available for these items, so each card is labeled accordingly. Sources are cited inline.</footer></main></body></html>
+</main>
+<footer class="footer">
+  <p>Sai's Daily Briefing · <time datetime="2026-12-18">2026-12-18</time> · Compiled from 27+ verified sources</p>
+  <p>Sources: <a href="#sources" onclick="document.getElementById('sources').scrollIntoView(); return false;">View all citations</a> · Repository: <a href="https://github.com/llucky998s-hash/sai-daily-briefing" target="_blank" rel="noopener">llucky998s-hash/sai-daily-briefing</a></p>
+  <p style="margin-top: 8px;">Published via GitHub Pages · Delivered to Telegram · <a href="https://hermes-agent.nousresearch.com/docs" target="_blank" rel="noopener">Hermes Agent</a></p>
+  <details id="sources" style="margin-top: 16px; text-align: left; max-width: 720px; margin-left: auto; margin-right: auto;">
+    <summary style="cursor: pointer; color: var(--text-muted);">Show all 27 sources</summary>
+    <div class="sources-list" style="margin-top: 8px;">
+      <ol>
+        <li><a href="https://aibriefs.news/ai-news-today" target="_blank" rel="noopener">AIBriefs: AI News Today Friday December 18 2026</a></li>
+        <li><a href="https://ravilution.ai/gazette/2026-12-18" target="_blank" rel="noopener">The AI Gazette: AI news for 18 December 2026</a></li>
+        <li><a href="https://vcdx133.com/2026/12/18/ai-daily-dec-18-2026/" target="_blank" rel="noopener">vcdx133: AI daily Dec 18 2026</a></li>
+        <li><a href="https://mistral.ai/news/mistral-5" target="_blank" rel="noopener">Mistral AI: Mistral 5 Nano and Flash announcement</a></li>
+        <li><a href="https://openai.com/index/introducing-gpt-6-3-astra/" target="_blank" rel="noopener">OpenAI: Introducing GPT-6.3 Astra</a></li>
+        <li><a href="https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/" target="_blank" rel="noopener">Meta: Tell Your Story With New Muse Image and Video Features</a></li>
+        <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">Google DeepMind: Gemini Decision 2 frontier decision model</a></li>
+        <li><a href="https://api-docs.deepseek.com/updates/" target="_blank" rel="noopener">DeepSeek API Docs: DeepSeek-V4.1-Flash-1214 Update</a></li>
+        <li><a href="https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16" target="_blank" rel="noopener">Hugging Face: NVIDIA Nemotron 3.5 Decision 8B model card</a></li>
+        <li><a href="https://www.anthropic.com/conjectures" target="_blank" rel="noopener">Anthropic: Introducing Claude Conjectures</a></li>
+        <li><a href="https://thinkingmachines.ai/news/inkling-interaction/" target="_blank" rel="noopener">Thinking Machines Lab: Introducing Inkling Interaction</a></li>
+        <li><a href="https://www.llm-releases.com/changelog" target="_blank" rel="noopener">LLM Releases: Changelog December 2026</a></li>
+        <li><a href="https://upcurrent.dev/trending-ai-github-repos/" target="_blank" rel="noopener">Upcurrent: GitHub Trending AI Repositories Today Dec 18 2026</a></li>
+        <li><a href="https://meetnewai.com/github-ai" target="_blank" rel="noopener">MeetNewAI: GitHub Trending AI Repos This Week Dec 11-18 2026</a></li>
+        <li><a href="https://gitstock.org/trending/monthly/2026-12-17" target="_blank" rel="noopener">GitStock: GitHub Monthly Trending Snapshot Dec 17 2026</a></li>
+        <li><a href="https://modelhunt.ai/guides/ai-model-release-dates/" target="_blank" rel="noopener">ModelHunt: AI model release dates December 2026</a></li>
+        <li><a href="https://www.llm-releases.com/reports/release-radar" target="_blank" rel="noopener">LLM Releases: Release Radar last 30 days</a></li>
+        <li><a href="https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/" target="_blank" rel="noopener">Google DeepMind: EmbeddingGemma for Biomedicine</a></li>
+        <li><a href="https://huggingface.co/blog/nvidia/nemotron-decide-handoff" target="_blank" rel="noopener">Hugging Face Blog: NVIDIA trains small model to pass agent runs to cheaper model</a></li>
+        <li><a href="https://github.com/openai/codex/releases/tag/rust-v0.179.0" target="_blank" rel="noopener">OpenAI Codex CLI 0.179.0 release notes</a></li>
+        <li><a href="https://arxiv.org/abs/2612.25673" target="_blank" rel="noopener">arXiv: Agent memory tools merge two users' mothers into one person</a></li>
+        <li><a href="https://arxiv.org/abs/2612.26750" target="_blank" rel="noopener">arXiv: Agents trust a search tool that quietly returns the wrong paragraphs</a></li>
+        <li><a href="https://github.com/walidboulanouar/freefall" target="_blank" rel="noopener">GitHub: walidboulanouar/freefall</a></li>
+        <li><a href="https://github.com/stablyai/orca" target="_blank" rel="noopener">GitHub: stablyai/orca</a></li>
+        <li><a href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">GitHub: wrong-nebula/sculta</a></li>
+        <li><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">GitHub: NousResearch/hermes-agent</a></li>
+        <li><a href="https://github.com/morluto/rea" target="_blank" rel="noopener">GitHub: morluto/rea</a></li>
+      </ol>
+    </div>
+  </details>
+</footer>
+</body>
+</html>
