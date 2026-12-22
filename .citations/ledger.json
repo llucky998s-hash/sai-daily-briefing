@@ -3,57 +3,63 @@
   "sources": [
     {
       "id": 1,
-      "url": "https://aienews.org/digest/2026-12-21",
-      "title": "AI News, December 21, 2026",
-      "accessed": "2026-12-21"
+      "url": "https://aienews.org/digest/2026-12-22",
+      "title": "",
+      "accessed": "2026-12-22"
     },
     {
       "id": 2,
-      "url": "https://www.fidelity.com/news/article/company-news/202612210854RTRSNEWSCOMBINED_KBN3XQ1DX-OUSBS_1",
+      "url": "https://aireleasetracker.com/latest",
       "title": "",
-      "accessed": "2026-12-21"
+      "accessed": "2026-12-22"
     },
     {
       "id": 3,
-      "url": "https://www.newsgathering.ai/2026-12-21/anthropics-ai-limits-spark-declaude-backlash",
+      "url": "https://github.com/explore?imz_s=61d5ul8vjkjuacv7jbsmt8v3r4&trending=repositories",
       "title": "",
-      "accessed": "2026-12-21"
+      "accessed": "2026-12-22"
     },
     {
       "id": 4,
-      "url": "https://www.benchleader.com/releases",
+      "url": "https://github.com/google/GNM",
       "title": "",
-      "accessed": "2026-12-21"
+      "accessed": "2026-12-22"
     },
     {
       "id": 5,
-      "url": "https://github.com/JackEasons/github-trending/blob/main/2026/2026-12-20.md",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
       "title": "",
-      "accessed": "2026-12-21"
+      "accessed": "2026-12-22"
     },
     {
       "id": 6,
-      "url": "https://www.nasa.gov/blogs",
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
       "title": "",
-      "accessed": "2026-12-21"
+      "accessed": "2026-12-22"
     },
     {
       "id": 7,
-      "url": "https://www.reuters.com/technology/magnificent-seven",
+      "url": "https://github.com/NVIDIA/physicsnemo",
       "title": "",
-      "accessed": "2026-12-21"
+      "accessed": "2026-12-22"
     },
     {
       "id": 8,
-      "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
       "title": "",
-      "accessed": "2026-12-21"
+      "accessed": "2026-12-22"
     },
     {
       "id": 9,
-      "url": "https://news.supwil.com/en/news/science/2026-12-21",
+      "url": "https://deepmind.google/discover/blog/bringing-real-time-security-oversight-to-ai-agents",
       "title": "",
-      "accessed": "2026-12-21"
+      "accessed": "2026-12-22"
+    },
+    {
+      "id": 10,
+      "url": "https://www.thehackernews.com/2026/12/anthropic-openai-launch-new-ai-models.html",
+      "title": "",
+      "accessed": "2026-12-22"
     }
   ]
 }
