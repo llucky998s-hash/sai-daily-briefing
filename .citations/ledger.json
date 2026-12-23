@@ -3,63 +3,93 @@
   "sources": [
     {
       "id": 1,
-      "url": "https://aienews.org/digest/2026-12-22",
-      "title": "",
-      "accessed": "2026-12-22"
+      "url": "https://www.aimorningbrief.dev/today",
+      "title": "AI Morning Brief, 23 Dec 2026",
+      "accessed": "2026-12-23"
     },
     {
       "id": 2,
-      "url": "https://aireleasetracker.com/latest",
-      "title": "",
-      "accessed": "2026-12-22"
+      "url": "https://ai.info/daily/2026-12-23",
+      "title": "AI.info Daily, 23 Dec 2026",
+      "accessed": "2026-12-23"
     },
     {
       "id": 3,
-      "url": "https://github.com/explore?imz_s=61d5ul8vjkjuacv7jbsmt8v3r4&trending=repositories",
-      "title": "",
-      "accessed": "2026-12-22"
+      "url": "https://agihunt.info/en/daily/2026-12-23",
+      "title": "AGI Hunt Daily, 23 Dec 2026",
+      "accessed": "2026-12-23"
     },
     {
       "id": 4,
-      "url": "https://github.com/google/GNM",
-      "title": "",
-      "accessed": "2026-12-22"
+      "url": "https://www.anthropic.com/news",
+      "title": "Anthropic Newsroom",
+      "accessed": "2026-12-23"
     },
     {
       "id": 5,
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "title": "",
-      "accessed": "2026-12-22"
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "OpenAI Financial Services",
+      "accessed": "2026-12-23"
     },
     {
       "id": 6,
-      "url": "https://github.com/HiveForensics-AI/knolo-core",
-      "title": "",
-      "accessed": "2026-12-22"
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "title": "Google DeepMind Security Oversight",
+      "accessed": "2026-12-23"
     },
     {
       "id": 7,
-      "url": "https://github.com/NVIDIA/physicsnemo",
-      "title": "",
-      "accessed": "2026-12-22"
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "title": "Liquid AI LFM3 DFlash2",
+      "accessed": "2026-12-23"
     },
     {
       "id": 8,
-      "url": "https://github.com/0x4m4/hexstrike-ai",
-      "title": "",
-      "accessed": "2026-12-22"
+      "url": "https://inference.report/github/2026-12-23",
+      "title": "Inference Report GitHub",
+      "accessed": "2026-12-23"
     },
     {
       "id": 9,
-      "url": "https://deepmind.google/discover/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "title": "",
-      "accessed": "2026-12-22"
+      "url": "https://github.com/NVIDIA/NOCA",
+      "title": "https://github.com/NVIDIA/NOCA",
+      "accessed": "2026-12-23"
     },
     {
       "id": 10,
-      "url": "https://www.thehackernews.com/2026/12/anthropic-openai-launch-new-ai-models.html",
-      "title": "",
-      "accessed": "2026-12-22"
+      "url": "https://github.com/google/GNM",
+      "title": "https://github.com/google/GNM",
+      "accessed": "2026-12-23"
+    },
+    {
+      "id": 11,
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "title": "https://github.com/sickn33/agentic-awesome-skills",
+      "accessed": "2026-12-23"
+    },
+    {
+      "id": 12,
+      "url": "https://github.com/NVIDIA/garak",
+      "title": "https://github.com/NVIDIA/garak",
+      "accessed": "2026-12-23"
+    },
+    {
+      "id": 13,
+      "url": "https://github.com/earendil-works/pi",
+      "title": "https://github.com/earendil-works/pi",
+      "accessed": "2026-12-23"
+    },
+    {
+      "id": 14,
+      "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch",
+      "title": "NASA LOXSAT Launch",
+      "accessed": "2026-12-23"
+    },
+    {
+      "id": 15,
+      "url": "https://newaimodels.org/open-weight-ai-models",
+      "title": "Open-weight model releases, 23 Dec 2026",
+      "accessed": "2026-12-23"
     }
   ]
 }
