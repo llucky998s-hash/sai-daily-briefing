@@ -3,93 +3,141 @@
   "sources": [
     {
       "id": 1,
-      "url": "https://www.aimorningbrief.dev/today",
-      "title": "AI Morning Brief, 23 Dec 2026",
-      "accessed": "2026-12-23"
+      "url": "https://aienews.org/digest/2026-12-24",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 2,
-      "url": "https://ai.info/daily/2026-12-23",
-      "title": "AI.info Daily, 23 Dec 2026",
-      "accessed": "2026-12-23"
+      "url": "https://voidbrief.com/day/2026-12-24",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 3,
-      "url": "https://agihunt.info/en/daily/2026-12-23",
-      "title": "AGI Hunt Daily, 23 Dec 2026",
-      "accessed": "2026-12-23"
+      "url": "https://hypeorslop.com/calendar/2026-12-24",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 4,
-      "url": "https://www.anthropic.com/news",
-      "title": "Anthropic Newsroom",
-      "accessed": "2026-12-23"
+      "url": "https://www.aimorningbrief.dev/brief/2026-12-24",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 5,
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "title": "OpenAI Financial Services",
-      "accessed": "2026-12-23"
+      "url": "https://ehangzhou.gov.cn/2026-12/24/c_300078.htm",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 6,
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "title": "Google DeepMind Security Oversight",
-      "accessed": "2026-12-23"
+      "url": "https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 7,
-      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-      "title": "Liquid AI LFM3 DFlash2",
-      "accessed": "2026-12-23"
+      "url": "https://spacenexus.us/briefing/2026-12-24",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 8,
-      "url": "https://inference.report/github/2026-12-23",
-      "title": "Inference Report GitHub",
-      "accessed": "2026-12-23"
+      "url": "https://github.com/topics/cua",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 9,
-      "url": "https://github.com/NVIDIA/NOCA",
-      "title": "https://github.com/NVIDIA/NOCA",
-      "accessed": "2026-12-23"
+      "url": "https://github.com/HKUDS",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 10,
-      "url": "https://github.com/google/GNM",
-      "title": "https://github.com/google/GNM",
-      "accessed": "2026-12-23"
+      "url": "https://github.com/topics/hermes-agent",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 11,
-      "url": "https://github.com/sickn33/agentic-awesome-skills",
-      "title": "https://github.com/sickn33/agentic-awesome-skills",
-      "accessed": "2026-12-23"
+      "url": "https://github.com/topics/mobile-agent",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 12,
-      "url": "https://github.com/NVIDIA/garak",
-      "title": "https://github.com/NVIDIA/garak",
-      "accessed": "2026-12-23"
+      "url": "https://github.com/topics/daily-digest",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 13,
-      "url": "https://github.com/earendil-works/pi",
-      "title": "https://github.com/earendil-works/pi",
-      "accessed": "2026-12-23"
+      "url": "https://benchlm.ai/model-updates",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 14,
-      "url": "https://www.nasa.gov/blogs/smallsatellites/2026/12/23/loxsat-launch",
-      "title": "NASA LOXSAT Launch",
-      "accessed": "2026-12-23"
+      "url": "https://springprompt.com/trends",
+      "title": "",
+      "accessed": "2026-12-24"
     },
     {
       "id": 15,
-      "url": "https://newaimodels.org/open-weight-ai-models",
-      "title": "Open-weight model releases, 23 Dec 2026",
-      "accessed": "2026-12-23"
+      "url": "https://digestai.news/models/latest",
+      "title": "",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": 16,
+      "url": "https://github.com/WURO-AI/WorldRUA",
+      "title": "",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": 17,
+      "url": "https://github.com/czg1225/PEAR-Go",
+      "title": "",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": 18,
+      "url": "https://github.com/YanjieZe/awesome-agentic-robotics",
+      "title": "",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": 19,
+      "url": "https://github.com/trycua/cua",
+      "title": "",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": 20,
+      "url": "https://github.com/simular-ai/Agent-S",
+      "title": "",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": 21,
+      "url": "https://github.com/HKUDS/nanobot",
+      "title": "",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": 22,
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "title": "",
+      "accessed": "2026-12-24"
+    },
+    {
+      "id": 23,
+      "url": "https://github.com/screenpipe/screenpipe",
+      "title": "",
+      "accessed": "2026-12-24"
     }
   ]
 }
