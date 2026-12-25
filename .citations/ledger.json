@@ -3,141 +3,87 @@
   "sources": [
     {
       "id": 1,
-      "url": "https://aienews.org/digest/2026-12-24",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://www.aimorningbrief.dev/brief/2026-12-25",
+      "title": "AI Morning Brief, 25 December 2026",
+      "accessed": "2026-12-25"
     },
     {
       "id": 2,
-      "url": "https://voidbrief.com/day/2026-12-24",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://www.aimorningbrief.dev/brief/2026-12-25/story/0",
+      "title": "OpenAI audio generation",
+      "accessed": "2026-12-25"
     },
     {
       "id": 3,
-      "url": "https://hypeorslop.com/calendar/2026-12-24",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://www.aimorningbrief.dev/brief/2026-12-25/story/1",
+      "title": "GLM-5.4 release",
+      "accessed": "2026-12-25"
     },
     {
       "id": 4,
-      "url": "https://www.aimorningbrief.dev/brief/2026-12-24",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://www.aimorningbrief.dev/brief/2026-12-25/story/3",
+      "title": "NVIDIA frontier model strategy",
+      "accessed": "2026-12-25"
     },
     {
       "id": 5,
-      "url": "https://ehangzhou.gov.cn/2026-12/24/c_300078.htm",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://www.aimorningbrief.dev/brief/2026-12-25/story/5",
+      "title": "OpenAI EIM-1 monitoring incident",
+      "accessed": "2026-12-25"
     },
     {
       "id": 6,
-      "url": "https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://polylog.news/ai/2026-12-25",
+      "title": "Polylog AI research and policy digest",
+      "accessed": "2026-12-25"
     },
     {
       "id": 7,
-      "url": "https://spacenexus.us/briefing/2026-12-24",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://huggingface.co/models",
+      "title": "Hugging Face model index",
+      "accessed": "2026-12-25"
     },
     {
       "id": 8,
-      "url": "https://github.com/topics/cua",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://ossradar.net/trending/ai-repos-this-week",
+      "title": "OSS Radar weekly AI repositories",
+      "accessed": "2026-12-25"
     },
     {
       "id": 9,
-      "url": "https://github.com/HKUDS",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://gittrend.top/blogs/weekly-ai-agent-development-and-tooling-dominate-new-github-projects-week-of-december-21-2026",
+      "title": "GitTrend weekly GitHub recap",
+      "accessed": "2026-12-25"
     },
     {
       "id": 10,
-      "url": "https://github.com/topics/hermes-agent",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://github.com/stablyai/orca",
+      "title": "stablyai/orca GitHub repository",
+      "accessed": "2026-12-25"
     },
     {
       "id": 11,
-      "url": "https://github.com/topics/mobile-agent",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://github.com/walidboulanouar/freefall",
+      "title": "walidboulanouar/freefall GitHub repository",
+      "accessed": "2026-12-25"
     },
     {
       "id": 12,
-      "url": "https://github.com/topics/daily-digest",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "title": "ccch1mneyyy/dsh-Go GitHub repository",
+      "accessed": "2026-12-25"
     },
     {
       "id": 13,
-      "url": "https://benchlm.ai/model-updates",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://github.com/BaaRai/ARTEX",
+      "title": "BaaRai/ARTEX GitHub repository",
+      "accessed": "2026-12-25"
     },
     {
       "id": 14,
-      "url": "https://springprompt.com/trends",
-      "title": "",
-      "accessed": "2026-12-24"
-    },
-    {
-      "id": 15,
-      "url": "https://digestai.news/models/latest",
-      "title": "",
-      "accessed": "2026-12-24"
-    },
-    {
-      "id": 16,
-      "url": "https://github.com/WURO-AI/WorldRUA",
-      "title": "",
-      "accessed": "2026-12-24"
-    },
-    {
-      "id": 17,
-      "url": "https://github.com/czg1225/PEAR-Go",
-      "title": "",
-      "accessed": "2026-12-24"
-    },
-    {
-      "id": 18,
-      "url": "https://github.com/YanjieZe/awesome-agentic-robotics",
-      "title": "",
-      "accessed": "2026-12-24"
-    },
-    {
-      "id": 19,
-      "url": "https://github.com/trycua/cua",
-      "title": "",
-      "accessed": "2026-12-24"
-    },
-    {
-      "id": 20,
-      "url": "https://github.com/simular-ai/Agent-S",
-      "title": "",
-      "accessed": "2026-12-24"
-    },
-    {
-      "id": 21,
-      "url": "https://github.com/HKUDS/nanobot",
-      "title": "",
-      "accessed": "2026-12-24"
-    },
-    {
-      "id": 22,
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "title": "",
-      "accessed": "2026-12-24"
-    },
-    {
-      "id": 23,
-      "url": "https://github.com/screenpipe/screenpipe",
-      "title": "",
-      "accessed": "2026-12-24"
+      "url": "https://github.com/wrong-nebula/sculta",
+      "title": "wrong-nebula/sculta GitHub repository",
+      "accessed": "2026-12-25"
     }
   ]
 }

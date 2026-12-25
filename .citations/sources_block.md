@@ -1,17 +1,15 @@
-## Sources
-
-[1] https://aienews.org/digest/2026-12-24
-[2] https://voidbrief.com/day/2026-12-24
-[3] https://hypeorslop.com/calendar/2026-12-24
-[4] https://www.aimorningbrief.dev/brief/2026-12-24
-[5] https://ehangzhou.gov.cn/2026-12/24/c_300078.htm
-[6] https://www.politico.com/news/2026/12/24/congress-pressing-forward-on-chips-bills-veto-or-not-01227435
-[7] https://spacenexus.us/briefing/2026-12-24
-[13] https://benchlm.ai/model-updates
-[14] https://springprompt.com/trends
-[15] https://digestai.news/models/latest
-[19] https://github.com/trycua/cua
-[20] https://github.com/simular-ai/Agent-S
-[21] https://github.com/HKUDS/nanobot
-[22] https://github.com/NousResearch/hermes-agent
-[23] https://github.com/screenpipe/screenpipe
+Sources:
+[1] https://www.aimorningbrief.dev/brief/2026-12-25 — AI Morning Brief, 25 December 2026
+[2] https://www.aimorningbrief.dev/brief/2026-12-25/story/0 — OpenAI audio generation
+[3] https://www.aimorningbrief.dev/brief/2026-12-25/story/1 — GLM-5.4 release
+[4] https://www.aimorningbrief.dev/brief/2026-12-25/story/3 — NVIDIA frontier model strategy
+[5] https://www.aimorningbrief.dev/brief/2026-12-25/story/5 — OpenAI EIM-1 monitoring incident
+[6] https://polylog.news/ai/2026-12-25 — Polylog AI research and policy digest
+[7] https://huggingface.co/models — Hugging Face model index
+[8] https://ossradar.net/trending/ai-repos-this-week — OSS Radar weekly AI repositories
+[9] https://gittrend.top/blogs/weekly-ai-agent-development-and-tooling-dominate-new-github-projects-week-of-december-21-2026 — GitTrend weekly GitHub recap
+[10] https://github.com/stablyai/orca — stablyai/orca GitHub repository
+[11] https://github.com/walidboulanouar/freefall — walidboulanouar/freefall GitHub repository
+[12] https://github.com/ccch1mneyyy/dsh-Go — ccch1mneyyy/dsh-Go GitHub repository
+[13] https://github.com/BaaRai/ARTEX — BaaRai/ARTEX GitHub repository
+[14] https://github.com/wrong-nebula/sculta — wrong-nebula/sculta GitHub repository
